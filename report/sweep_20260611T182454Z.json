@@ -1,0 +1,153 @@
+{
+ "purpose": "Level 3 cheap sweep (terms PROVISIONAL until recounted by the other engine)",
+ "total_new_terms": 14,
+ "time_s": 1394.9,
+ "cand_budget": 250000000000.0,
+ "set_budget": 4000000000.0,
+ "results": {
+  "A096236": {
+   "base": 3,
+   "new_terms": []
+  },
+  "A096237": {
+   "base": 4,
+   "new_terms": []
+  },
+  "A096238": {
+   "base": 5,
+   "new_terms": []
+  },
+  "A096239": {
+   "base": 6,
+   "new_terms": []
+  },
+  "A096240": {
+   "base": 7,
+   "new_terms": []
+  },
+  "A096241": {
+   "base": 8,
+   "new_terms": [
+    {
+     "n": 14,
+     "a_n": 6756349166,
+     "ratio": 6.0979,
+     "time_s": 353.6,
+     "stored_set": false
+    }
+   ]
+  },
+  "A096242": {
+   "base": 9,
+   "new_terms": [
+    {
+     "n": 11,
+     "a_n": 5056361,
+     "ratio": 4.4347,
+     "time_s": 0.3,
+     "stored_set": true
+    },
+    {
+     "n": 12,
+     "a_n": 22726556,
+     "ratio": 4.4946,
+     "time_s": 2.0,
+     "stored_set": true
+    },
+    {
+     "n": 13,
+     "a_n": 103351642,
+     "ratio": 4.5476,
+     "time_s": 5.5,
+     "stored_set": true
+    },
+    {
+     "n": 14,
+     "a_n": 475048816,
+     "ratio": 4.5964,
+     "time_s": 27.2,
+     "stored_set": true
+    },
+    {
+     "n": 15,
+     "a_n": 2203389725,
+     "ratio": 4.6382,
+     "time_s": 136.7,
+     "stored_set": true
+    }
+   ]
+  },
+  "A096243": {
+   "base": 10,
+   "new_terms": [
+    {
+     "n": 12,
+     "a_n": 5018716664,
+     "ratio": 8.0662,
+     "time_s": 245.6,
+     "stored_set": false
+    }
+   ]
+  },
+  "A096244": {
+   "base": 11,
+   "new_terms": [
+    {
+     "n": 11,
+     "a_n": 5842191,
+     "ratio": 4.331,
+     "time_s": 0.4,
+     "stored_set": true
+    },
+    {
+     "n": 12,
+     "a_n": 25557881,
+     "ratio": 4.3747,
+     "time_s": 2.8,
+     "stored_set": true
+    },
+    {
+     "n": 13,
+     "a_n": 112824205,
+     "ratio": 4.4145,
+     "time_s": 6.5,
+     "stored_set": true
+    },
+    {
+     "n": 14,
+     "a_n": 502028456,
+     "ratio": 4.4497,
+     "time_s": 31.4,
+     "stored_set": true
+    },
+    {
+     "n": 15,
+     "a_n": 2247889251,
+     "ratio": 4.4776,
+     "time_s": 157.2,
+     "stored_set": true
+    }
+   ]
+  },
+  "A096245": {
+   "base": 12,
+   "new_terms": [
+    {
+     "n": 10,
+     "a_n": 797302047,
+     "ratio": 9.8964,
+     "time_s": 36.7,
+     "stored_set": true
+    },
+    {
+     "n": 11,
+     "a_n": 8060890618,
+     "ratio": 10.1102,
+     "time_s": 384.6,
+     "stored_set": false
+    }
+   ]
+  }
+ },
+ "timestamp_utc": "2026-06-11T18:24:54.157886+00:00"
+}

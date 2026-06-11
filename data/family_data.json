@@ -1,0 +1,271 @@
+{
+ "A096236": {
+  "base": 3,
+  "offset": 1,
+  "terms": [
+   1,
+   2,
+   4,
+   7,
+   13,
+   24,
+   38,
+   72,
+   122,
+   226,
+   400,
+   684,
+   1246,
+   2381,
+   4384,
+   8330,
+   15839,
+   30617,
+   58764,
+   113987,
+   221994,
+   434498,
+   852036,
+   1673320,
+   3296641,
+   6509179
+  ],
+  "n_max": 26,
+  "name": "Number of n-digit base-3 deletable primes.",
+  "keyword": "nonn,more,base",
+  "comment": [
+   "A prime p is a base-b deletable prime if when written in base b it has the property that removing some digit leaves either the empty string or another deletable prime. \"Digit\" means digit in base b.",
+   "Deleting a digit cannot leave any leading zeros in the new string. For example, deleting the 2 in 2003 to obtain 003 is not allowed."
+  ]
+ },
+ "A096237": {
+  "base": 4,
+  "offset": 1,
+  "terms": [
+   2,
+   3,
+   9,
+   26,
+   75,
+   213,
+   615,
+   1853,
+   5854,
+   18664,
+   61248,
+   205300,
+   698575,
+   2409598,
+   8408050,
+   29657194,
+   105628699,
+   379298191
+  ],
+  "n_max": 18,
+  "name": "Number of n-digit base-4 deletable primes.",
+  "keyword": "nonn,base,more",
+  "comment": [
+   "A prime p is a base-b deletable prime if when written in base b it has the property that removing some digit leaves either the empty string or another deletable prime. \"Digit\" means digit in base b.",
+   "Deleting a digit cannot leave any leading zeros in the new string. For example, deleting the 2 in 2003 to obtain 003 is not allowed."
+  ]
+ },
+ "A096238": {
+  "base": 5,
+  "offset": 1,
+  "terms": [
+   2,
+   6,
+   14,
+   32,
+   69,
+   156,
+   377,
+   855,
+   2072,
+   5131,
+   12922,
+   32619,
+   83945,
+   217305,
+   571560,
+   1517012,
+   4056107
+  ],
+  "n_max": 17,
+  "name": "Number of n-digit base-5 deletable primes.",
+  "keyword": "nonn,base,more",
+  "comment": [
+   "A prime p is a base-b deletable prime if when written in base b it has the property that removing some digit leaves either the empty string or another deletable prime. \"Digit\" means digit in base b.",
+   "Deleting a digit cannot leave any leading zeros in the new string. For example, deleting the 2 in 2003 to obtain 003 is not allowed."
+  ]
+ },
+ "A096239": {
+  "base": 6,
+  "offset": 1,
+  "terms": [
+   3,
+   7,
+   32,
+   135,
+   597,
+   2787,
+   13374,
+   66071,
+   335895,
+   1743974,
+   9216391,
+   49420750,
+   268312356
+  ],
+  "n_max": 13,
+  "name": "Number of n-digit base-6 deletable primes.",
+  "keyword": "nonn,base,more",
+  "comment": [
+   "A prime p is a base-b deletable prime if when written in base b it has the property that removing some digit leaves either the empty string or another deletable prime. \"Digit\" means digit in base b.",
+   "Deleting a digit cannot leave any leading zeros in the new string. For example, deleting the 2 in 2003 to obtain 003 is not allowed."
+  ]
+ },
+ "A096240": {
+  "base": 7,
+  "offset": 1,
+  "terms": [
+   3,
+   7,
+   21,
+   59,
+   184,
+   534,
+   1620,
+   4889,
+   15607,
+   50138,
+   165569,
+   551580,
+   1860565,
+   6345080
+  ],
+  "n_max": 14,
+  "name": "Number of n-digit base-7 deletable primes.",
+  "keyword": "nonn,base,more",
+  "comment": [
+   "A prime p is a base-b deletable prime if when written in base b it has the property that removing some digit leaves either the empty string or another deletable prime. \"Digit\" means digit in base b.",
+   "Deleting a digit cannot leave any leading zeros in the new string. For example, deleting the 2 in 2003 to obtain 003 is not allowed."
+  ]
+ },
+ "A096241": {
+  "base": 8,
+  "offset": 1,
+  "terms": [
+   4,
+   14,
+   50,
+   238,
+   1123,
+   5792,
+   30598,
+   166056,
+   927639,
+   5308458,
+   30984757
+  ],
+  "n_max": 11,
+  "name": "Number of n-digit base-8 deletable primes.",
+  "keyword": "nonn,base,more",
+  "comment": [
+   "A prime p is a base-b deletable prime if when written in base b it has the property that removing some digit leaves either the empty string or another deletable prime. \"Digit\" means digit in base b.",
+   "Deleting a digit cannot leave any leading zeros in the new string. For example, deleting the 2 in 2003 to obtain 003 is not allowed."
+  ]
+ },
+ "A096242": {
+  "base": 9,
+  "offset": 1,
+  "terms": [
+   4,
+   14,
+   58,
+   221,
+   911,
+   3638,
+   14687,
+   61435,
+   262189,
+   1140171
+  ],
+  "n_max": 10,
+  "name": "Number of n-digit base-9 deletable primes.",
+  "keyword": "nonn,base,more",
+  "comment": [
+   "A prime p is a base-b deletable prime if when written in base b it has the property that removing some digit leaves either the empty string or another deletable prime. \"Digit\" means digit in base b.",
+   "Deleting a digit cannot leave any leading zeros in the new string. For example, deleting the 2 in 2003 to obtain 003 is not allowed."
+  ]
+ },
+ "A096243": {
+  "base": 10,
+  "offset": 1,
+  "terms": [
+   4,
+   16,
+   94,
+   585,
+   3788,
+   25768,
+   182762,
+   1340905,
+   10135727,
+   78580647,
+   622188500
+  ],
+  "n_max": 11,
+  "name": "Number of n-digit base-10 deletable primes.",
+  "keyword": "nonn,more,base",
+  "comment": [
+   "A prime p is a base-b deletable prime if when written in base b it has the property that removing some digit leaves either the empty string or another deletable prime.",
+   "Deleting a digit cannot leave any leading zeros in the new string. For example, deleting the 2 in 2003 to obtain 003 is not allowed."
+  ]
+ },
+ "A096244": {
+  "base": 11,
+  "offset": 1,
+  "terms": [
+   4,
+   16,
+   73,
+   288,
+   1117,
+   4472,
+   18120,
+   74643,
+   315174,
+   1348936
+  ],
+  "n_max": 10,
+  "name": "Number of n-digit base-11 deletable primes.",
+  "keyword": "nonn,base,more",
+  "comment": [
+   "A prime p is a base-b deletable prime if when written in base b it has the property that removing some digit leaves either the empty string or another deletable prime. \"Digit\" means digit in base b.",
+   "Deleting a digit cannot leave any leading zeros in the new string. For example, deleting the 2 in 2003 to obtain 003 is not allowed."
+  ]
+ },
+ "A096245": {
+  "base": 12,
+  "offset": 1,
+  "terms": [
+   5,
+   25,
+   186,
+   1398,
+   11500,
+   99074,
+   893062,
+   8352961,
+   80564801
+  ],
+  "n_max": 9,
+  "name": "Number of n-digit base-12 deletable primes.",
+  "keyword": "nonn,base,more",
+  "comment": [
+   "A prime p is a base-b deletable prime if, when written in base b, it has the property that removing some digit leaves either the empty string or another deletable prime. \"Digit\" means digit in base b.",
+   "Deleting a digit cannot leave any leading 0's in the new string. For example, deleting the 2 in 2003 to obtain 003 is not allowed."
+  ]
+ }
+}

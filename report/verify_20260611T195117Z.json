@@ -1,0 +1,78 @@
+{
+ "purpose": "Level 3.5 independent re-derivation",
+ "all_verified": true,
+ "results": {
+  "A096236": {
+   "base": 3,
+   "target": 35,
+   "verdict": "VERIFIED",
+   "time_s": 446.9,
+   "mismatches": []
+  },
+  "A096237": {
+   "base": 4,
+   "target": 20,
+   "verdict": "VERIFIED",
+   "time_s": 497.6,
+   "mismatches": []
+  },
+  "A096238": {
+   "base": 5,
+   "target": 24,
+   "verdict": "VERIFIED",
+   "time_s": 685.7,
+   "mismatches": []
+  },
+  "A096239": {
+   "base": 6,
+   "target": 15,
+   "verdict": "VERIFIED",
+   "time_s": 654.2,
+   "mismatches": []
+  },
+  "A096240": {
+   "base": 7,
+   "target": 19,
+   "verdict": "VERIFIED",
+   "time_s": 349.9,
+   "mismatches": []
+  },
+  "A096241": {
+   "base": 8,
+   "target": 14,
+   "verdict": "VERIFIED",
+   "time_s": 456.1,
+   "mismatches": []
+  },
+  "A096242": {
+   "base": 9,
+   "target": 15,
+   "verdict": "VERIFIED",
+   "time_s": 157.5,
+   "mismatches": []
+  },
+  "A096243": {
+   "base": 10,
+   "target": 12,
+   "verdict": "VERIFIED",
+   "time_s": 288.7,
+   "mismatches": []
+  },
+  "A096244": {
+   "base": 11,
+   "target": 15,
+   "verdict": "VERIFIED",
+   "time_s": 177.3,
+   "mismatches": []
+  },
+  "A096245": {
+   "base": 12,
+   "target": 11,
+   "verdict": "VERIFIED",
+   "time_s": 441.7,
+   "mismatches": []
+  }
+ },
+ "total_time_s": 4166.0,
+ "timestamp_utc": "2026-06-11T19:51:17.662132+00:00"
+}
